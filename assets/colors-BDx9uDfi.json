@@ -3,7 +3,7 @@
     "file": "VH - Design System",
     "fileKey": "3u9Sq9ppjXUlB4PwzkDV9R",
     "url": "https://www.figma.com/design/3u9Sq9ppjXUlB4PwzkDV9R/VH---Design-System",
-    "readDate": "2026-11-12"
+    "readDate": "2026-12-04"
   },
   "collection": {
     "id": "VariableCollectionId:2819:18426",
@@ -5390,7 +5390,7 @@
       {
         "id": "VariableID:4272:1618",
         "key": "e5cb608b0cac34481cddb6501f1fa0a199ebb4e0",
-        "name": "Base/Orange Back 7",
+        "name": "Mono/Orange  7",
         "description": "",
         "remote": false,
         "hiddenFromPublishing": false,
@@ -5401,18 +5401,18 @@
         "type": "COLOR",
         "valuesByMode": {
           "2819:0": {
-            "r": 0.929411768913269,
-            "g": 0.6078431606292725,
-            "b": 0.13333334028720856,
+            "r": 0.843137264251709,
+            "g": 0.5529412031173706,
+            "b": 0.12156862765550613,
             "a": 0.07000000029802322,
-            "hex": "#ED9B2212"
+            "hex": "#D78D1F12"
           },
           "2971:0": {
-            "r": 0.929411768913269,
-            "g": 0.6078431606292725,
-            "b": 0.13333334028720856,
+            "r": 0.843137264251709,
+            "g": 0.5529412031173706,
+            "b": 0.12156862765550613,
             "a": 0.07000000029802322,
-            "hex": "#ED9B2212"
+            "hex": "#D78D1F12"
           }
         }
       },
