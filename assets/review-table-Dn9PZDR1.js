@@ -1,0 +1,1 @@
+import{m as e,ot as t}from"./ui-BLhAEyPb.js";var n=t();function r({links:t}){return(0,n.jsx)(`ul`,{className:`review-links`,"aria-label":`Где посмотреть`,children:t.map(({href:t,label:r,step:i})=>(0,n.jsxs)(`li`,{children:[(0,n.jsx)(e,{href:t,target:`_blank`,rel:`noopener noreferrer`,children:r}),i&&(0,n.jsx)(`span`,{children:i})]},t))})}export{r as t};
