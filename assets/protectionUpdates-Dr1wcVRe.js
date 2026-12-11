@@ -1,1 +1,0 @@
-import"./modulepreload-polyfill-P2Xu9kJm.js";import{n as e}from"./tasks-C3tspq0N.js";var t=new URL(`../tasks/`,window.location.href);t.searchParams.set(`task`,e),t.hash=window.location.hash,window.location.replace(t.href);
