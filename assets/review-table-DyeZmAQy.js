@@ -1,0 +1,1 @@
+import{lt as e,m as t}from"./ui-CiFYKGwR.js";var n=e();function r({links:e}){return(0,n.jsx)(`ul`,{className:`review-links`,"aria-label":`Где посмотреть`,children:e.map(({href:e,label:r,step:i})=>(0,n.jsxs)(`li`,{children:[(0,n.jsx)(t,{href:e,target:`_blank`,rel:`noopener noreferrer`,children:r}),i&&(0,n.jsx)(`span`,{children:i})]},e))})}export{r as t};
